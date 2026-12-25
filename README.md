@@ -1,6 +1,6 @@
 # Ranesh Shankar — Engineering Portfolio
 
-Static HTML, CSS and JavaScript. Six engineering projects, interactive case studies, About Me, skills, and contact links. No build step, packages, API keys, or server required.
+Static HTML, CSS and JavaScript. Five engineering projects, interactive case studies, About Me, skills, and contact links. No build step, packages, API keys, or server required.
 
 ## Publish with GitHub Pages
 1. Review all public contact details and content in index.html and app.js.
